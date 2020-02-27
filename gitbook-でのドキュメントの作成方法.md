@@ -25,5 +25,9 @@
 ### npm run publish
 - git pages へ公開
 
-## pdf, epub
-- TODO
+## pdf の作成
+- pdfの出力作成シェルを実行してください
+```
+$ cd technical-book8
+$ ./book.sh
+```
