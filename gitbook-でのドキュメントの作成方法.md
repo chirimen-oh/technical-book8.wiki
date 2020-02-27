@@ -9,6 +9,11 @@
   - calibre で自動的に改ページを任せると意図しない所で改ページされるので、注意が必要
   - 
 
+## 参考サイト
+- [GitBook によるドキュメント作成 qiita](https://qiita.com/mebiusbox2/items/938af4b0d0bf7a4d3e33)
+- [GitBook によるドキュメント作成](http://mebiusbox.github.io/contents/gitbook/)
+- [Gitbookによるドキュメント作成.pdf](https://github.com/mebiusbox/docs/blob/master/Gitbook%E3%81%AB%E3%82%88%E3%82%8B%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E4%BD%9C%E6%88%90.pdf)
+
 ## スクリプト
 ### npm run init
 - gitbook 初期化
